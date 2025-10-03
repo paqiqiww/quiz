@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Interaktif</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="quiz-container">
+    <h1>Quiz Interaktif</h1>
+    <div id="quiz">
+      <div id="question">Pertanyaan akan muncul di sini</div>
+      <div class="options">
+        <button class="option-btn" onclick="checkAnswer(0)">Opsi 1</button>
+        <button class="option-btn" onclick="checkAnswer(1)">Opsi 2</button>
+        <button class="option-btn" onclick="checkAnswer(2)">Opsi 3</button>
+        <button class="option-btn" onclick="checkAnswer(3)">Opsi 4</button>
+      </div>
+      <p id="timer">Waktu: 15</p>
+      <p id="score"></p>
+      <button id="next-btn" onclick="nextQuestion()">Pertanyaan Selanjutnya</button>
+    </div>
+  </div>
+
+  <!-- Modal Score -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <h2>Quiz Selesai!</h2>
+      <p id="final-score"></p>
+      <button onclick="closeModal()">Tutup</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
